@@ -1,1 +1,1 @@
-NGINX Load Balance
+NGINX 负载均衡
